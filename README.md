@@ -202,8 +202,6 @@ real-estate-data-analytics/
 │
 └── README.md
 
-Update the folder names above to match the actual structure of your GitHub repository.
-
 ## 📈 Project Outcome
 The project demonstrates an end-to-end cloud analytics workflow:
 Data Collection
