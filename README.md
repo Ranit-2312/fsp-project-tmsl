@@ -1,4 +1,4 @@
-🎯 Project Objectives
+## 🎯 Project Objectives
 Store and manage real estate datasets using cloud storage.
 Integrate AWS S3 with Snowflake.
 Create and manage analytical tables in Snowflake.
@@ -8,10 +8,11 @@ Calculate rental yields and other business metrics.
 Create analytical output tables for visualization.
 Build an interactive Power BI dashboard.
 Understand an end-to-end cloud data analytics workflow.
-🗂️ Datasets
+
+## 🗂️ Datasets
 The project uses three main datasets.
 
-1. District Prices Monthly
+### 1. District Prices Monthly
 Contains monthly aggregated real estate market trends by district.
 Key attributes include:
 Year/Month
@@ -25,7 +26,7 @@ Number of listings
 Central Bank key rate
 Average mortgage rate
 
-3. Rentals
+### 2. Rentals
 Contains individual rental property listings.
 Key attributes include:
 Property ID
@@ -48,7 +49,7 @@ Distance from city center
 Monthly rent
 Rent per square meter
 
-3. Secondary Market
+### 3. Secondary Market
 Contains individual resale property listings.
 Key attributes include:
 Property ID
@@ -71,15 +72,15 @@ Distance from city center
 Property price
 Price per square meter
 
-☁️ Cloud Data Pipeline
-Step 1 — Dataset Management
+## ☁️ Cloud Data Pipeline
+### Step 1 — Dataset Management
 The datasets were maintained in GitHub and uploaded to Amazon S3 for cloud-based storage.
 
-Step 2 — AWS S3
+### Step 2 — AWS S3
 Amazon S3 was used as the cloud storage layer for the project datasets.
 Dataset → AWS S3 Bucket
 
-Step 3 — Snowflake Integration
+### Step 3 — Snowflake Integration
 Snowflake was connected to the AWS S3 bucket using an external stage.
 The datasets were then loaded into Snowflake tables for analysis.
 
@@ -89,7 +90,7 @@ Snowflake External Stage
    ↓
 Snowflake Tables
 
-Step 4 — SQL Analysis
+### Step 4 — SQL Analysis
 Analytical queries were written in Snowflake SQL to generate insights from the datasets.
 The analysis includes:
 Price trends
@@ -101,9 +102,10 @@ Rental yield analysis
 Property characteristics
 Listing trends
 
-Step 5 — Power BI
+### Step 5 — Power BI
 The analytical output tables were imported into Power BI to create an interactive dashboard.
-🧮 SQL Analysis
+
+## 🧮 SQL Analysis
 Snowflake SQL was used extensively for data analysis.
 Techniques used include:
 CTEs
@@ -116,7 +118,8 @@ PARTITION BY
 QUALIFY
 Calculated metrics
 Percentage calculations
-Example Analysis
+
+### Example Analysis
 
 Rental yield was calculated using:
 Rental Yield (%) =
@@ -124,7 +127,7 @@ Rental Yield (%) =
 
 The analysis combines rental and secondary-market information to identify districts with comparatively higher rental yields.
 
-📊 Power BI Dashboard
+## 📊 Power BI Dashboard
 The analytical results were visualized using Power BI.
 The dashboard includes:
 KPI cards
@@ -139,7 +142,7 @@ Interactive filters and slicers
 
 The dashboard was designed to help users explore real estate market trends from different perspectives.
 
-🔍 Key Business Questions
+## 🔍 Key Business Questions
 The project investigates questions such as:
 
 How do property prices vary across districts?
@@ -153,7 +156,7 @@ How does proximity to metro stations affect rental properties?
 Which districts have higher property listing activity?
 What are the major trends in the real estate market?
 
-🛠️ Technology Stack
+## 🛠️ Technology Stack
 Programming & Analysis:
 Python
 Pandas
@@ -172,7 +175,7 @@ Version Control:
 Git
 GitHub
 
-📁 Project Structure
+## 📁 Project Structure
 real-estate-data-analytics/
 
 │
@@ -201,7 +204,7 @@ real-estate-data-analytics/
 
 Update the folder names above to match the actual structure of your GitHub repository.
 
-📈 Project Outcome
+## 📈 Project Outcome
 The project demonstrates an end-to-end cloud analytics workflow:
 Data Collection
       ↓
@@ -227,7 +230,7 @@ Business intelligence
 Data visualization
 Cloud-to-BI workflows
 
-🚀 Future Improvements
+## 🚀 Future Improvements
 The current workflow involves some manual steps. Future improvements could include:
 Automated data ingestion
 Scheduled data pipelines
@@ -237,7 +240,8 @@ Automated Power BI refresh
 Real-time or near-real-time data integration
 Data quality monitoring
 Pipeline orchestration
-👨‍💻 Author
+
+## 👨‍💻 Author
 
 Ranit Karmakar
 
