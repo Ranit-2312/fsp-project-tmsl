@@ -174,6 +174,7 @@ GitHub
 
 📁 Project Structure
 real-estate-data-analytics/
+
 │
 ├── data/
 │   ├── district_prices_monthly.csv
